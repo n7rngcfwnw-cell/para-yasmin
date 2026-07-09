@@ -1,103 +1,394 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Para Yasmin ❤️</title>
+
 <style>
-body{
+
+*{
 margin:0;
-font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-background:#0f0f18;
-color:white;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+background:linear-gradient(180deg,#0b1020,#111827);
 display:flex;
 justify-content:center;
-padding:40px 18px;
+align-items:center;
+min-height:100vh;
+padding:25px;
+color:white;
+overflow:hidden;
 }
+
+body::before{
+content:"";
+position:fixed;
+width:220%;
+height:220%;
+background:
+radial-gradient(circle,#ff4f9a33 2px,transparent 2px);
+background-size:80px 80px;
+animation:fundo 18s linear infinite;
+z-index:-2;
+}
+
+@keyframes fundo{
+from{
+transform:translateY(0);
+}
+to{
+transform:translateY(-80px);
+}
+}
+
 .card{
+width:100%;
 max-width:760px;
-background:#1b1b29;
-border-radius:24px;
-padding:40px 28px;
-box-shadow:0 0 30px rgba(255,105,180,.15);
+background:#161d31;
+padding:42px 28px;
+border-radius:28px;
+box-shadow:0 0 40px rgba(255,80,150,.25);
+animation:aparecer 1s ease;
 }
-h1{font-size:2.3em;text-align:center}
+
+@keyframes aparecer{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+h1{
+text-align:center;
+font-size:2.3em;
+margin-bottom:25px;
+}
+
 p{
-font-size:1.15em;
+font-size:1.12em;
 line-height:1.9;
+margin-bottom:18px;
+color:#ececec;
 }
+
+.destaque{
+color:#ff72b5;
+font-weight:bold;
+}
+
 .btn{
 display:block;
-margin:20px auto;
-background:#ff4f8b;
-color:white;
-padding:16px 26px;
-border-radius:999px;
-text-decoration:none;
-font-weight:bold;
-width:max-content;
-}
-#texto{display:none;margin-top:25px;animation:fade 1.2s ease;}
-@keyframes fade{
-from{opacity:0;transform:translateY(20px);}
-to{opacity:1;transform:translateY(0);}
-}
-.final{
+width:100%;
 text-align:center;
-margin-top:45px;
-font-size:1.2em;
+text-decoration:none;
+padding:18px;
+margin-top:20px;
+border-radius:50px;
+font-size:1.15em;
+font-weight:bold;
+transition:.3s;
 }
+
+.spotify{
+background:#ff4f9a;
+color:white;
+}
+
+.spotify:hover{
+transform:scale(1.03);
+background:#ff2d87;
+}
+.continuar{
+background:#ffffff;
+color:#111827;
+}
+
+.continuar:hover{
+transform:scale(1.03);
+}
+
+#carta{
+display:none;
+margin-top:35px;
+animation:fade 1s ease;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(25px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.assinatura{
+text-align:center;
+font-size:1.35em;
+margin-top:40px;
+font-weight:bold;
+}
+
+#extra{
+display:none;
+margin-top:30px;
+padding:22px;
+background:#202b47;
+border-left:5px solid #ff4f9a;
+border-radius:18px;
+animation:fade .8s ease;
+}
+
+footer{
+margin-top:35px;
+text-align:center;
+color:#bfbfbf;
+font-size:.9em;
+}
+
 </style>
-<script>
-function mostrar(){
-document.getElementById("texto").style.display="block";
-window.scrollTo({top:220,behavior:"smooth"});
-}
-</script>
 </head>
+
 <body>
+
 <div class="card">
+
 <h1>❤️ Para Yasmin</h1>
 
-<p style="text-align:center;">
-Se você chegou até aqui, é porque aceitou ler um pedacinho do meu coração.<br>
+<p>
+Algumas coisas são mais fáceis de escrever
+do que dizer olhando nos olhos.
+</p>
+
+<p class="destaque">
+Então... eu resolvi escrever.
+</p>
+
+<a
+class="btn spotify"
+target="_blank"
+href="https://open.spotify.com/track/7Gk5OrMYaMRtT2JmgJVAfk?si=GAOfIpgGTMmc4aSSuNY7bg&utm_source=copy-link">
+
+🎵 Ouvir Pupila primeiro
+
+</a>
+
+<a
+class="btn continuar"
+href="#"
+onclick="abrirCarta();return false;">
+
+❤️ Já estou ouvindo
+
+</a>
+
+<div id="carta">
+<p>
+
+Respira fundo...
+
+</p>
+
+<p>
+
+Se você chegou até aqui,
+é porque aceitou ler um pedacinho do meu coração.
+
 Obrigado por isso. ❤️
+
 </p>
 
-<a class="btn" target="_blank" href="https://open.spotify.com/search/Pupila">🎵 Abrir "Pupila" no Spotify</a>
+<p>
 
-<div style="text-align:center">
-<button class="btn" onclick="mostrar()">Um pedacinho do meu coração...</button>
+Se você visse com os meus olhos,
+talvez entendesse o quanto o seu sorriso
+e o seu olhar são bonitos
+e o quanto você é especial.
+
+</p>
+
+<p>
+
+Ainda estou conhecendo você,
+e acho que isso é uma das coisas mais legais...
+porque a cada conversa eu descubro um detalhe novo
+e fico com mais vontade de conhecer quem você realmente é.
+
+</p>
+
+<p>
+
+Você me faz bem de um jeito leve e raro.
+
+Mesmo nos dias difíceis,
+conversar com você,
+ou até só passar um tempinho do seu lado,
+consegue mudar completamente o meu dia.
+
+</p>
+
+<p>
+
+Você me traz paz.
+
+Obrigado por ser tão atenciosa comigo,
+por me fazer sentir tão à vontade
+sendo eu mesmo.
+
+</p>
+
+<p>
+
+Eu ainda não conheço todos os seus defeitos,
+nem todas as suas qualidades.
+
+Mas uma coisa eu já sei:
+
+<strong>eu gosto da paz que sinto quando estou com você.</strong>
+
+</p>
+
+<p>
+
+É bom descobrir que a presença de alguém
+pode somar à nossa paz,
+e não tirar ela.
+
+</p>
+
+<p>
+
+Não sei onde essa história vai chegar.
+
+Na verdade,
+nem quero ter pressa.
+
+Quero viver cada momento com calma,
+sinceridade
+e um sorriso no rosto.
+
+</p>
+<p>
+
+Só queria que você soubesse
+que eu gosto muito de conversar com você.
+
+Gosto da pessoa que você é.
+
+Do jeito que você me trata.
+
+Da paz que você me passa.
+
+</p>
+
+<p>
+
+Espero, de verdade,
+que essa seja só a primeira
+de muitas lembranças bonitas
+que a gente ainda possa construir juntos.
+
+</p>
+
+<div class="assinatura">
+
+Com carinho,
+
+<br><br>
+
+Vini ❤️
+
 </div>
 
-<div id="texto">
+<br>
+
+<a
+
+class="btn spotify"
+
+href="#"
+
+onclick="mostrarExtra();return false;">
+
+💌 Mais uma coisinha...
+
+</a>
+
+<div id="extra">
+
 <p>
-Se você visse com os meus olhos, talvez entendesse o quanto seu sorriso e o seu olhar são bonitos e o quanto você é especial.
+
+Se algum dia você duvidar
+do quanto você é especial...
+
+lembra desse dia.
+
 </p>
 
 <p>
-Ainda estou conhecendo você, mas cada conversa me deixa com mais vontade de descobrir quem você é. Você me faz bem de um jeito leve e raro. Mesmo nos dias difíceis, conversar com você — ou simplesmente passar um tempinho ao seu lado — consegue melhorar completamente o meu dia.
+
+Obrigado por aceitar
+ler um pedacinho
+do meu coração.
+
+❤️
+
 </p>
 
-<p>
-Você me traz paz. Só de estar perto de você, ou até mesmo só de te olhar. Obrigado por ser tão atenciosa comigo e por me fazer sentir tão à vontade sendo eu mesmo.
-</p>
-
-<p>
-Eu não sei onde tudo isso vai chegar. Também não quero correr. Quero conhecer você no seu tempo, viver cada momento com calma e deixar Deus conduzir cada passo.
-</p>
-
-<p>
-Só queria que você soubesse que conhecer você foi uma das melhores coisas que aconteceram comigo esse ano.
-</p>
-
-<div class="final">
-<p><strong>Com carinho,<br>Vini ❤️</strong></p>
-<p><em>Obrigado por ler um pedacinho do meu coração.</em></p>
 </div>
-</div>
 
 </div>
+
+<footer>
+
+Feito especialmente para você.
+
+</footer>
+
+</div>
+
+<script>
+
+function abrirCarta(){
+
+document.getElementById("carta").style.display="block";
+
+window.scrollTo({
+
+top:document.body.scrollHeight,
+
+behavior:"smooth"
+
+});
+
+}
+
+function mostrarExtra(){
+
+document.getElementById("extra").style.display="block";
+
+window.scrollTo({
+
+top:document.body.scrollHeight,
+
+behavior:"smooth"
+
+});
+
+}
+</script>
+
 </body>
+
 </html>
